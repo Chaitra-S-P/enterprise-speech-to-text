@@ -13,3 +13,6 @@ data/*.m4a
 
 # Mac
 .DS_Store
+
+# PyCharm
+.idea/
