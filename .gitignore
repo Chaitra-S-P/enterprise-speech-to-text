@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Audio test files
+data/*.wav
+data/*.mp3
+data/*.m4a
+
+# Mac
+.DS_Store
